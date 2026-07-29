@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-07-22'
+  last_updated: '2026-07-29'
 papers:
   nBpU2rYAAAAJ:0EnyYjriUFMC:
     citations: 19
     title: Semi-supervised few-shot learning for fine-grained disaster tweet classification
     year: '2023'
   nBpU2rYAAAAJ:3fE2CSJIrl8C:
-    citations: 22
+    citations: 23
     title: 'Large Language Models Are Involuntary Truth-Tellers: Exploiting Fallacy Failure for Jailbreak Attacks'
     year: '2024'
   nBpU2rYAAAAJ:4DMP91E08xMC:
@@ -30,11 +30,11 @@ papers:
     title: 'When users change their mind: Evaluating interruptible agents in long-horizon web navigation'
     year: '2026'
   nBpU2rYAAAAJ:KlAtU1dfN6UC:
-    citations: 11
+    citations: 12
     title: Towards enhancing health coaching dialogue in low-resource settings
     year: '2022'
   nBpU2rYAAAAJ:L8Ckcad2t8MC:
-    citations: 5
+    citations: 6
     title: "Veracity Bias and Beyond: Uncovering LLMs\u2019 Hidden Beliefs in Problem-Solving Reasoning"
     year: '2025'
   nBpU2rYAAAAJ:LkGwnXOMwfcC:
@@ -46,7 +46,7 @@ papers:
     title: 'Paraphrase and Solve: Exploring and Exploiting the Impact of Surface Form on Mathematical Reasoning in Large Language Models'
     year: '2024'
   nBpU2rYAAAAJ:QIV2ME_5wuYC:
-    citations: 18
+    citations: 19
     title: 'A call for collaborative intelligence: Why human-agent systems should precede ai autonomy'
     year: '2025'
   nBpU2rYAAAAJ:Se3iqnhoufwC:
@@ -58,11 +58,11 @@ papers:
     title: 'ImplicitAVE: An Open-Source Dataset and Multimodal LLMs Benchmark for Implicit Attribute Value Extraction'
     year: '2024'
   nBpU2rYAAAAJ:Wp0gIr-vW9MC:
-    citations: 2
+    citations: 3
     title: 'Amory: Building Coherent Narrative-Driven Agent Memory through Agentic Reasoning'
     year: '2026'
   nBpU2rYAAAAJ:YOwf2qJgpHMC:
-    citations: 13
+    citations: 14
     title: 'Unveiling Performance Challenges of Large Language Models in Low-Resource Healthcare: A Demographic Fairness Perspective'
     year: '2024'
   nBpU2rYAAAAJ:ZeXyd9-uunAC:
@@ -78,7 +78,7 @@ papers:
     title: 'Testnuc: Enhancing test-time computing approaches and scaling through neighboring unlabeled data consistency'
     year: '2025'
   nBpU2rYAAAAJ:kNdYIx-mwKoC:
-    citations: 6
+    citations: 7
     title: Modeling Low-Resource Health Coaching Dialogues via Neuro-Symbolic Goal Summarization and Text-Units-Text Generation
     year: '2024'
   nBpU2rYAAAAJ:mVmsd5A6BfQC:
@@ -90,10 +90,10 @@ papers:
     title: 'LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey'
     year: '2025'
   nBpU2rYAAAAJ:roLk4NBRz8UC:
-    citations: 23
+    citations: 24
     title: 'Towards Data Contamination Detection for Modern Large Language Models: Limitations, Inconsistencies, and Oracle Challenges'
     year: '2024'
   nBpU2rYAAAAJ:ufrVoPGSRksC:
-    citations: 122
+    citations: 126
     title: 'PersonaGym: Evaluating Persona Agents and LLMs'
     year: '2024'
